@@ -68,5 +68,11 @@
     ],
     "coverageDirectory": "../coverage",
     "testEnvironment": "node"
+  },
+  "doxla": {
+    "components": {
+      "dir": "docs/components"
+    },
+    "dependencies": {}
   }
 }
